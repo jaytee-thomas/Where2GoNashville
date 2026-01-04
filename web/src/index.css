@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+  --dark-bg: rgb(13, 13, 13);
+  --card-bg: rgb(21, 21, 21);
+  --electric-blue: rgb(0, 123, 255);
+  --white: rgb(255, 255, 255);
+  --muted: rgb(187, 187, 187);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+

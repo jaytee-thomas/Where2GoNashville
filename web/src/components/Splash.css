@@ -1,0 +1,76 @@
+.splash-screen {
+  width: 100%;
+  height: 100%;
+  background: var(--dark-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+.splash-content {
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.splash-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 16px;
+}
+
+@media (min-width: 768px) {
+  .splash-title {
+    font-size: 48px;
+  }
+}
+
+.splash-subtitle {
+  font-size: 16px;
+  color: var(--muted);
+  margin-bottom: 60px;
+}
+
+@media (min-width: 768px) {
+  .splash-subtitle {
+    font-size: 18px;
+  }
+}
+
+.skyline-container {
+  margin-top: 40px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.skyline {
+  width: 100%;
+  max-width: 500px;
+  height: 200px;
+  background: var(--electric-blue);
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.6);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@media (min-width: 768px) {
+  .skyline {
+    height: 250px;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(0, 123, 255, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(0, 123, 255, 0.9);
+  }
+}
+
